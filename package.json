@@ -27,11 +27,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/advent-of-code-puzzle-input.git"
+    "url": "https://github.com/mikeFrees/advent-of-code-puzzle-input.git"
   },
-  "homepage": "https://github.com/yourusername/advent-of-code-puzzle-input#readme",
+  "homepage": "https://github.com/mikeFrees/advent-of-code-puzzle-input#readme",
   "bugs": {
-    "url": "https://github.com/yourusername/advent-of-code-puzzle-input/issues"
+    "url": "https://github.com/mikeFrees/advent-of-code-puzzle-input/issues"
   },
   "engines": {
     "node": ">=14"
