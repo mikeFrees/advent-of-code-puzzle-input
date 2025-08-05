@@ -1,0 +1,39 @@
+{
+  "name": "advent-of-code-puzzle-input",
+  "version": "1.0.0",
+  "description": "Fetches and caches Advent of Code puzzle input for a given day and year, using your session cookie.",
+  "main": "dist/adventOfCodePuzzleInput.js",
+  "types": "dist/adventOfCodePuzzleInput.d.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "node-fetch": "^2.6.7",
+    "node-localstorage": "^2.2.1"
+  },
+  "devDependencies": {
+    "@types/node-localstorage": "^1.3.3"
+  },
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "adventofcode",
+    "puzzle",
+    "input",
+    "fetch"
+  ],
+  "author": "Frees Mike",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/advent-of-code-puzzle-input.git"
+  },
+  "homepage": "https://github.com/yourusername/advent-of-code-puzzle-input#readme",
+  "bugs": {
+    "url": "https://github.com/yourusername/advent-of-code-puzzle-input/issues"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}
